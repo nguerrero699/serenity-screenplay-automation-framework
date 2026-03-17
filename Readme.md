@@ -6,7 +6,7 @@ Framework de automatización construido con **Serenity BDD** utilizando el patr�
 
 ## 🧱 Tech Stack
 
-- Java 17
+- Java 17 +
 - Serenity BDD
 - Screenplay Pattern
 - Selenium WebDriver
